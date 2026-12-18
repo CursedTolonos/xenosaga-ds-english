@@ -7,7 +7,7 @@ Nintendo DS retelling of the first two Xenosaga episodes.
 screenshot or Japanese script here. You need your own backup of the original
 Japanese game.
 
-## Status: v0.9 (beta)
+## Status: v0.9.1 (beta)
 
 Translated:
 
@@ -41,7 +41,7 @@ On macOS or Linux use `python3` instead of `py`. Your original file is not chang
 The patch in [`patch/`](patch) is in the standard VCDIFF format that xdelta3 uses:
 
 ```
-xdelta3 -d -s "Your original.nds" patch/Xenosaga_I-II_DS_English_v0.9.xdelta "Xenosaga I+II (English).nds"
+xdelta3 -d -s "Your original.nds" patch/Xenosaga_I-II_DS_English_v0.9.1.xdelta "Xenosaga I+II (English).nds"
 ```
 
 Start a new game. Saves from the Japanese version can show the wrong glossary

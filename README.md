@@ -7,7 +7,7 @@ Nintendo DS retelling of the first two Xenosaga episodes.
 screenshot or Japanese script here. You need your own backup of the original
 Japanese game.
 
-## Status: v0.9.1 (beta)
+## Status: v0.9.2 (beta)
 
 Translated:
 
@@ -16,10 +16,16 @@ Translated:
 - the glossary, sorted from A to Z, including the red words you can open during dialogue
 - mail, plug-in cards, battle messages, minigames and label graphics
 
-Every story line is translated, but only the start of the game has
-been played in English so far: the tutorial, the first field battle, the menus,
-the glossary and the first mail, all in the melonDS emulator. Expect some typos
-or lines that wrap badly later on. Please open an issue and say where you were.
+All of the English text has been read against the Japanese. Most of the story
+has not been played through in English yet, so expect a few typos or lines that
+wrap badly. Please open an issue and say where you were.
+
+Tested so far:
+
+- melonDS: the tutorial, the first battles, the menus, the glossary, the first
+  mail, the start of all seven minigames and a few later scenes
+- New 3DS with a flashcard: v0.9.1 ran well up to the tutorial, including the
+  menus. Saving on real hardware is not confirmed yet.
 
 ## How to use
 
@@ -41,7 +47,7 @@ On macOS or Linux use `python3` instead of `py`. Your original file is not chang
 The patch in [`patch/`](patch) is in the standard VCDIFF format that xdelta3 uses:
 
 ```
-xdelta3 -d -s "Your original.nds" patch/Xenosaga_I-II_DS_English_v0.9.1.xdelta "Xenosaga I+II (English).nds"
+xdelta3 -d -s "Your original.nds" patch/Xenosaga_I-II_DS_English_v0.9.2.xdelta "Xenosaga I+II (English).nds"
 ```
 
 Start a new game. Saves from the Japanese version can show the wrong glossary

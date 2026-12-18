@@ -1,0 +1,14 @@
+# Never commit game files
+*.nds
+*.srl
+*.sav
+*.dsv
+*.ml[0-9]
+*.bin
+*.ncgr
+*.nclr
+*.nscr
+*.png
+*.jpg
+*.bmp
+__pycache__/

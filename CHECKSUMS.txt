@@ -1,0 +1,15 @@
+Original ROM (Japan, AXSJ), 64 MB
+  CRC32 6BCE1271
+  MD5   6a94137d9ff8441c6f88b356409fd305
+  SHA-1 b84242a09ae8a1b665950d0c4df3e36bc5d5f560
+
+Patched ROM (English v0.9)
+  CRC32 A08F66BC
+  MD5   418197fba0abcb2c5ed8fdf378832c1a
+  SHA-1 c5b2747f4ec8a4fac3f96b4bb3fa9bc70a31498c
+
+Patch file v0.9
+  CRC32 3771B835
+  MD5   d8a1f961cf79ebc14052cfbb14d45426
+  SHA-1 d790b7ba848c504cafb0a52a239d6aed5e3e9ccc
+

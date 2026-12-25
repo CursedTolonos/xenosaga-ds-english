@@ -26,8 +26,8 @@ style of the originals. It has also been proofread by a person.
 How it was tested:
 
 - DeSmuME: the whole main story, over several test builds of this version and
-  partly with cheats to get through battles, so
-  the difficulty is untested. A few late puzzles were skipped.
+  partly with cheats to get through battles, so the difficulty is untested. A few
+  late puzzles were skipped in that run and then solved in a separate test.
 - melonDS: earlier versions, with the tutorial, the menus, the glossary, mail
   and the start of all seven minigames
 - New 3DS with a flashcard: v0.9.1 ran well up to the tutorial, including the

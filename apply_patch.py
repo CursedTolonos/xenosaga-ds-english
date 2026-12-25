@@ -90,8 +90,8 @@ if __name__ == '__main__':
     if len(sys.argv) not in (2, 3):
         sys.exit(__doc__)
     here = os.path.dirname(os.path.abspath(__file__))
-    patch = os.path.join(here, 'patch', 'Xenosaga_I-II_DS_English_v0.9.2.xdelta')
-    out = sys.argv[2] if len(sys.argv) == 3 else 'Xenosaga I+II (English v0.9.2).nds'
+    patch = os.path.join(here, 'patch', 'Xenosaga_I-II_DS_English_v0.9.3.xdelta')
+    out = sys.argv[2] if len(sys.argv) == 3 else 'Xenosaga I+II (English v0.9.3).nds'
     if os.path.abspath(out) == os.path.abspath(sys.argv[1]):
         sys.exit('Choose a different output name, so your original is kept.')
     with open(sys.argv[1], 'rb') as f:

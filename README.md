@@ -21,7 +21,7 @@ chapters up to the credits.
 
 The script has been read against the Japanese and compared with the English
 PlayStation 2 script wherever the scenes match, to keep the meaning, names and
-style of the originals.
+style of the originals. It has also been proofread by a person.
 
 How it was tested:
 
